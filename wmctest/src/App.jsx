@@ -29,6 +29,7 @@ function ShowClicks({ clicks }) {
     return <p>Es wurde schon {clicks} mal geklickt</p>;
 }
 
+
 function ProductList({products, isLegal, onButtonClick}) {
     const filteredProducts = isLegal
         ? products.filter(product => product.isLegal === isLegal)
@@ -37,11 +38,12 @@ function ProductList({products, isLegal, onButtonClick}) {
     if(products.length === 0){
         return(<p>Leider ist die Liste leer</p>);
     }
+
     return (
         <>
             <ul>
                 {filteredProducts.map(product => (
-                    <li key={product.id}> {product.name}</li>
+                    <li key={product.id} > {product.name}</li>
                 ))}
             </ul>
             <button onClick={onButtonClick}>Bitte klick mich!</button>
