@@ -43,7 +43,7 @@ function ProductList({products, isLegal, onButtonClick}) {
         <>
             <ul>
                 {filteredProducts.map(product => (
-                    <li key={product.id} > {product.name}</li>
+                    <li key={product.id} > {product.name} , {product.price} "€"</li>
                 ))}
             </ul>
             <button onClick={onButtonClick}>Bitte klick mich!</button>
